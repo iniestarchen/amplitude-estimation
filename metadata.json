@@ -1,0 +1,32 @@
+{
+  "id": "amplitude-estimation",
+  "name": "Amplitude Estimation",
+  "category": "search",
+  "description": "Estimate the amplitude a = sin\u00b2(\u03c0/8) \u2248 0.146 using 3 precision qubits via quantum phase estimation.",
+  "long_description": "Quantum amplitude estimation generalises Grover's algorithm. Given an operator A such that A|0\u27e9 = \u221a(1-a)|0\u27e9|good=0\u27e9 + \u221aa|1\u27e9|good=1\u27e9, the algorithm estimates a with quadratic speedup over classical Monte Carlo. It applies QPE to the Grover operator Q = -AS\u2080A\u2020Schi. This circuit uses 3 evaluation qubits for ~3 bits of precision and a single system qubit prepared with Ry(\u03c0/4) (a = sin\u00b2(\u03c0/8)).",
+  "difficulty": "advanced",
+  "qubit_count": 4,
+  "clbit_count": 3,
+  "gate_count": 16,
+  "depth": 10,
+  "tags": [
+    "amplitude-estimation",
+    "qpe",
+    "grover",
+    "monte-carlo"
+  ],
+  "circuit_formats": [
+    "qasm2"
+  ],
+  "source_file": "circuit.qasm",
+  "expected_output": "Binary fraction close to 1/8=0.125 (a \u2248 0.146 \u2192 phase \u2248 0.125)",
+  "references": [
+    {
+      "title": "Brassard et al. (2002). Quantum Amplitude Amplification and Estimation. AMS Contemporary Mathematics 305",
+      "url": "https://doi.org/10.1090/conm/305/05215"
+    }
+  ],
+  "author": "OpenQC Community",
+  "license": "MIT",
+  "version": "1.0.0"
+}
