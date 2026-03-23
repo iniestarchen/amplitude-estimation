@@ -1,0 +1,29 @@
+{
+  "slug": "amplitude-estimation",
+  "name": "Amplitude Estimation",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Estimate the amplitude a using 3 precision qubits via quantum phase estimation.",
+  "industries": [
+    "finance",
+    "education"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "advanced",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 4,
+  "tags": [
+    "amplitude-estimation",
+    "qpe",
+    "monte-carlo"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "year_introduced": 2000
+  }
+}
